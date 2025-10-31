@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "backend"
+version = "0.1.0"
+description = "Online store backend"
+authors = ["Zeeshan Shafi <shanain1122@gmal.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.120.2"
+uvicorn = "^0.38.0"
+motor = "^3.7.1"
+redis = "^7.0.1"
+pydantic = {extras = ["email"], version = "^2.12.3"}
+python-dotenv = "^1.2.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
